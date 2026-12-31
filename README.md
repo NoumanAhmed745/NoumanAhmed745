@@ -31,17 +31,6 @@ What's next?
 
 I'm focusing on improving my programming skills, understanding data structures, and learning more about Data Science.
 
----
-
-### 📊 GitHub Overview
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=NoumanAhmed745&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=NoumanAhmed745\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=NoumanAhmed745&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=NoumanAhmed745\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
-
----
-
-*Always learning, always building.* 🚀
-
-
 I believe there's always something new to learn.
 
 Thanks for stopping by!
